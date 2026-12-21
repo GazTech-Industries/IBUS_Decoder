@@ -1,0 +1,6 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# host test binary
+test/test_ibus_frame
